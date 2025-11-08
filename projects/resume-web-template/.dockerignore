@@ -1,0 +1,11 @@
+# Ignore files not needed in the Docker build context
+.git
+.gitignore
+WARP.md
+README.md
+node_modules/
+*.log
+dist/
+build/
+.cache/
+.tmp/

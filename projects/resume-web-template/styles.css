@@ -1,0 +1,51 @@
+/* Base */
+:root {
+  --bg: #ffffff;
+  --fg: #1f2937;
+  --muted: #6b7280;
+  --primary: #0ea5e9;
+  --border: #e5e7eb;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #38bdf8;
+  --border: #1f2937;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+.container { max-width: 900px; margin: 0 auto; padding: 0 1rem; }
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .25rem; }
+section { margin: 2rem 0; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--border); background: linear-gradient(180deg, rgba(14,165,233,0.08), transparent); }
+.site-header .tagline { color: var(--muted); margin: .25rem 0; }
+.site-header .contact a { color: var(--primary); text-decoration: none; margin-right: .5rem; }
+.site-header .contact a:hover { text-decoration: underline; }
+.theme-toggle { margin: .75rem 0 1rem; padding: .4rem .7rem; border: 1px solid var(--border); background: transparent; color: var(--fg); border-radius: 6px; cursor: pointer; }
+
+/* Experience */
+.role { padding: 1rem 0; border-top: 1px solid var(--border); }
+.role header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.role .meta { color: var(--muted); font-size: .95rem; }
+
+/* Grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: .5rem 1rem; padding-left: 1rem; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); padding: 2rem 0; color: var(--muted); }

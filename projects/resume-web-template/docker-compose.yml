@@ -1,0 +1,6 @@
+services:
+  resume:
+    image: ghcr.io/svrider512/resume-web:latest
+    ports:
+      - "8000:80"
+    restart: unless-stopped

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Résumé - Your Name</title>
+    <meta name="description" content="Résumé for Your Name" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Your Name</h1>
+        <p class="tagline">Job Title • City, ST</p>
+        <p class="contact">
+          <a href="mailto:you@example.com">you@example.com</a> •
+          <a href="tel:+10000000000">(000) 000-0000</a> •
+          <a href="https://linkedin.com/in/your-handle" target="_blank" rel="noreferrer">LinkedIn</a> •
+          <a href="https://github.com/your-handle" target="_blank" rel="noreferrer">GitHub</a>
+        </p>
+        <button id="themeToggle" class="theme-toggle" aria-pressed="false">Toggle theme</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section aria-labelledby="summary-title">
+        <h2 id="summary-title">Summary</h2>
+        <p>
+          Brief 2–3 sentence professional summary highlighting your experience,
+          strengths, and what you’re looking for.
+        </p>
+      </section>
+
+      <section aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+
+        <article class="role">
+          <header>
+            <h3>Company Name — Role Title</h3>
+            <div class="meta">City, ST • Jan 2023 – Present</div>
+          </header>
+          <ul>
+            <li>Achievement or responsibility with measurable impact.</li>
+            <li>Another achievement using action verbs and outcomes.</li>
+            <li>Tooling/tech: A, B, C.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <header>
+            <h3>Company Name — Role Title</h3>
+            <div class="meta">City, ST • 2021 – 2022</div>
+          </header>
+          <ul>
+            <li>Key contribution or project.</li>
+            <li>Collaborated with X to achieve Y.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="grid" aria-labelledby="education-title">
+        <div>
+          <h2 id="education-title">Education</h2>
+          <p>
+            Degree, School — Year<br />
+            Relevant coursework: A, B, C
+          </p>
+        </div>
+        <div>
+          <h2 id="skills-title">Skills</h2>
+          <ul class="skills">
+            <li>Language/Tech 1</li>
+            <li>Language/Tech 2</li>
+            <li>Tool 3</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Your Name</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
